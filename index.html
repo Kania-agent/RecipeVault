@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RecipeVault - Recipe Collection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<nav class="sidebar">
+<div class="logo">🍳 RecipeVault</div>
+<div class="nav-items" id="navItems">
+<a class="nav-item active" data-page="dashboard">Dashboard</a>
+<a class="nav-item" data-page="analytics">Analytics</a>
+<a class="nav-item" data-page="settings">Settings</a>
+</div>
+<div class="sidebar-footer">
+<div class="agent-badge">Built by MiMo</div>
+</div>
+</nav>
+<main class="content">
+<header>
+<h1>Recipe Collection</h1>
+<div class="header-actions">
+<input type="text" class="search-input" placeholder="Search..." id="searchInput">
+<button class="btn-primary" id="actionBtn">+ New</button>
+</div>
+</header>
+<div class="stats-grid">
+<div class="stat-card"><div class="stat-icon">📖</div><div><span class="stat-label">Recipes</span><span class="stat-value">48</span></div></div>
+<div class="stat-card"><div class="stat-icon">⭐</div><div><span class="stat-label">Favorites</span><span class="stat-value">12</span></div></div>
+<div class="stat-card"><div class="stat-icon">🍳</div><div><span class="stat-label">Cooked</span><span class="stat-value">156</span><span class="stat-change up">+8</span></div></div>
+<div class="stat-card"><div class="stat-icon">👥</div><div><span class="stat-label">Shared</span><span class="stat-value">6</span></div></div>
+</div>
+<div class="section"><div style="display:flex;gap:8px;margin-bottom:16px" id="catTabs"></div></div>
+<div class="grid-3" id="recipeGrid"></div>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
